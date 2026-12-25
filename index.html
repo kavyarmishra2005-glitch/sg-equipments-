@@ -66,6 +66,28 @@
       -ms-overflow-style: none;
       scrollbar-width: none;
     }
+    .product-img-wrap {
+      position: relative;
+      background: linear-gradient(90deg, #f1f5f9 25%, #e2e8f0 50%, #f1f5f9 75%);
+      background-size: 200% 100%;
+      animation: imgShimmer 1.2s infinite;
+    }
+    .product-img-wrap.is-loaded,
+    .product-img-wrap.is-empty {
+      animation: none;
+      background: #f8fafc;
+    }
+    .product-img-wrap img {
+      opacity: 0;
+      transition: opacity 0.25s ease;
+    }
+    .product-img-wrap.is-loaded img {
+      opacity: 1;
+    }
+    @keyframes imgShimmer {
+      0% { background-position: 200% 0; }
+      100% { background-position: -200% 0; }
+    }
   </style>
 </head>
 <body class="bg-[#F8F9FA] text-slate-800 font-sans antialiased overflow-x-hidden">
@@ -81,6 +103,8 @@
             <img
               src="logo1.jpg"
               alt="S.G. Equipments"
+              fetchpriority="high"
+              decoding="async"
               class="h-16 sm:h-20 w-auto object-contain"
               onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='logo1.jpeg';}else{this.style.display='none';this.nextElementSibling.style.display='block';}"
             />
@@ -498,6 +522,7 @@
             <img
               src="logo2.jpg"
               alt="S.G. Equipments - Manufacturer of Modern & Unique Poultry Equipments"
+              decoding="async"
               class="h-14 sm:h-16 w-auto object-contain"
               onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='logo2.jpeg';}else{this.style.display='none';this.nextElementSibling.style.display='block';}"
             />
@@ -571,6 +596,7 @@
   <!-- ==================== JAVASCRIPT LOGIC ==================== -->
   <script>
     const PRIMARY_WHATSAPP = '919823133397';
+    const IMG_CACHE_PREFIX = 'sg_thumb_v1_';
 
     const categories = [
       'All',
@@ -746,27 +772,76 @@
       'Raking Machine': ['POULTRY RAKING MACHINE BIG - 2.jpg'],
     };
 
-    function attachProductImage(imgEl, productName, wrapperEl) {
-      const base = (productName || '').trim();
-      const mapped = productImageMap[base] || [];
-      const fallback = [
-        base + '.jpg',
-        base + '.jpeg',
-        base + '.webp',
-        base + '.JPG',
-        base + '.JPEG',
-      ];
-      const candidates = [...new Set([...mapped, ...fallback])];
-      let idx = 0;
-      imgEl.onerror = () => {
-        idx += 1;
-        if (idx < candidates.length) {
-          imgEl.src = encodeURI(candidates[idx]);
-        } else if (wrapperEl) {
-          wrapperEl.style.display = 'none';
+    function shrinkAndCacheImage(url, imgEl, wrapperEl) {
+      const cacheKey = IMG_CACHE_PREFIX + url;
+
+      try {
+        const cached = localStorage.getItem(cacheKey);
+        if (cached) {
+          imgEl.onload = () => wrapperEl && wrapperEl.classList.add('is-loaded');
+          imgEl.src = cached;
+          return;
+        }
+      } catch (_) {}
+
+      const tempImg = new Image();
+      tempImg.crossOrigin = 'anonymous';
+      tempImg.onload = () => {
+        try {
+          const maxDim = 480;
+          let { width, height } = tempImg;
+          if (width > maxDim || height > maxDim) {
+            if (width >= height) {
+              height = Math.round((height * maxDim) / width);
+              width = maxDim;
+            } else {
+              width = Math.round((width * maxDim) / height);
+              height = maxDim;
+            }
+          }
+
+          const canvas = document.createElement('canvas');
+          canvas.width = width;
+          canvas.height = height;
+          const ctx = canvas.getContext('2d');
+          ctx.fillStyle = '#ffffff';
+          ctx.fillRect(0, 0, width, height);
+          ctx.drawImage(tempImg, 0, 0, width, height);
+
+          const shrunkDataUrl = canvas.toDataURL('image/jpeg', 0.72);
+          imgEl.onload = () => wrapperEl && wrapperEl.classList.add('is-loaded');
+          imgEl.src = shrunkDataUrl;
+
+          try {
+            localStorage.setItem(cacheKey, shrunkDataUrl);
+          } catch (_) {}
+        } catch (_) {
+          imgEl.onload = () => wrapperEl && wrapperEl.classList.add('is-loaded');
+          imgEl.src = url;
         }
       };
-      imgEl.src = encodeURI(candidates[0]);
+      tempImg.onerror = () => {
+        imgEl.onload = () => wrapperEl && wrapperEl.classList.add('is-loaded');
+        imgEl.onerror = () => {
+          if (wrapperEl) {
+            wrapperEl.classList.add('is-empty');
+            wrapperEl.style.display = 'none';
+          }
+        };
+        imgEl.src = url;
+      };
+      tempImg.src = url;
+    }
+
+    function attachProductImage(imgEl, productName, wrapperEl, isPriority = false) {
+      const base = (productName || '').trim();
+      const mapped = productImageMap[base];
+      const url = encodeURI(mapped && mapped.length ? mapped[0] : base + '.jpg');
+
+      imgEl.decoding = 'async';
+      if (isPriority) imgEl.fetchPriority = 'high';
+
+      shrinkAndCacheImage(url, imgEl, wrapperEl);
     }
 
     let activeCategory = 'All';
@@ -848,7 +923,8 @@
       noProductsState.classList.add('hidden');
       gridContainer.innerHTML = '';
 
-      filtered.forEach((product) => {
+      filtered.forEach((product, i) => {
+        const isPriority = i < 8;
         const card = document.createElement('div');
         card.className = `rounded-2xl bg-white border ${product.featured ? 'border-gold shadow-md' : 'border-slate-200 shadow-sm'} p-5 flex flex-col justify-between hover:shadow-lg hover:border-navy/40 transition-all`;
 
@@ -856,8 +932,8 @@
 
         card.innerHTML = `
           <div>
-            <div class="product-img-wrap w-full h-36 rounded-xl bg-slate-50 border border-slate-100 mb-3 overflow-hidden flex items-center justify-center">
-              <img alt="${product.name}" loading="lazy" class="w-full h-full object-contain p-2" />
+            <div class="product-img-wrap w-full h-36 rounded-xl border border-slate-100 mb-3 overflow-hidden flex items-center justify-center">
+              <img alt="${product.name}" ${isPriority ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" class="w-full h-full object-contain p-2" />
             </div>
             <div class="flex items-center justify-between gap-2 mb-3">
               <span class="inline-block px-2.5 py-1 rounded-lg border text-[11px] font-bold ${getBadgeClasses(product.category)}">
@@ -882,7 +958,7 @@
 
         const imgEl = card.querySelector('.product-img-wrap img');
         const imgWrap = card.querySelector('.product-img-wrap');
-        attachProductImage(imgEl, product.name, imgWrap);
+        attachProductImage(imgEl, product.name, imgWrap, isPriority);
 
         card.querySelector('.inquire-btn').addEventListener('click', () => {
           inquireProduct(product.name);
@@ -914,7 +990,7 @@
 
       modalImageWrap.classList.remove('hidden');
       modalImage.alt = product.name;
-      attachProductImage(modalImage, product.name, modalImageWrap);
+      attachProductImage(modalImage, product.name, modalImageWrap, true);
 
       const rows = product.specs
         .map(
