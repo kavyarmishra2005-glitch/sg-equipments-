@@ -1,0 +1,998 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>S.G. Equipments | Manufacturer of Modern & Unique Poultry Equipments</title>
+  <meta name="description" content="S.G. Equipments, Nashik (Est. 2014) - Leading manufacturer of complete range of modern and unique poultry equipments including drinkers, feeders, brooders, automation systems, crates, and tools." />
+  <link rel="icon" type="image/jpeg" href="logo1.jpg" />
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              DEFAULT: '#141E61',
+              light: '#1B2A78',
+              dark: '#0E1547',
+            },
+            gold: {
+              DEFAULT: '#F5B800',
+              bright: '#FFC107',
+              soft: '#FFF8E1',
+            },
+            brandRed: {
+              DEFAULT: '#C62828',
+              dark: '#A31F1F',
+            },
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    .hero-pattern {
+      background:
+        linear-gradient(135deg, rgba(20, 30, 97, 0.96) 0%, rgba(27, 42, 120, 0.92) 60%, rgba(20, 30, 97, 0.98) 100%),
+        radial-gradient(circle at 85% 20%, rgba(245, 184, 0, 0.25) 0%, transparent 45%);
+    }
+    .gold-diagonal {
+      background: linear-gradient(125deg, #F5B800 0%, #FFC107 100%);
+    }
+    .specs-scroll::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    .specs-scroll::-webkit-scrollbar-thumb {
+      background: #CBD5E1;
+      border-radius: 9999px;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="bg-[#F8F9FA] text-slate-800 font-sans antialiased overflow-x-hidden">
+
+  <!-- ==================== STICKY NAVIGATION BAR ==================== -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-24">
+
+        <!-- Brand Logo Mark (Enlarged logo1 at top of website) -->
+        <a href="#home" class="flex items-center group shrink-0">
+          <div class="bg-white rounded-xl px-1.5 py-1 flex items-center justify-center group-hover:scale-[1.02] transition-transform">
+            <img
+              src="logo1.jpg"
+              alt="S.G. Equipments"
+              class="h-16 sm:h-20 w-auto object-contain"
+              onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='logo1.jpeg';}else{this.style.display='none';this.nextElementSibling.style.display='block';}"
+            />
+            <span class="hidden text-xl sm:text-2xl font-extrabold text-brandRed tracking-tight px-2 py-1">S.G. Equipments</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center gap-7" aria-label="Primary Navigation">
+          <a href="#home" class="text-sm font-semibold text-slate-700 hover:text-navy transition-colors">Home</a>
+          <a href="#about" class="text-sm font-semibold text-slate-700 hover:text-navy transition-colors">About Us</a>
+          <a href="#products" class="text-sm font-semibold text-slate-700 hover:text-navy transition-colors">Products</a>
+          <a href="#contact" class="text-sm font-semibold text-slate-700 hover:text-navy transition-colors">Contact</a>
+          <a href="#contact" class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-navy text-white text-sm font-bold shadow-md hover:bg-navy-light active:scale-95 transition-all">
+            Get Quote
+          </a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" class="md:hidden p-2.5 rounded-xl text-navy hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-gold">
+          <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+          <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-5 shadow-lg">
+      <div class="flex flex-col gap-2">
+        <a href="#home" class="mobile-nav-link px-4 py-3 rounded-xl font-semibold text-slate-800 hover:bg-slate-100">Home</a>
+        <a href="#about" class="mobile-nav-link px-4 py-3 rounded-xl font-semibold text-slate-800 hover:bg-slate-100">About Us</a>
+        <a href="#products" class="mobile-nav-link px-4 py-3 rounded-xl font-semibold text-slate-800 hover:bg-slate-100">Products</a>
+        <a href="#contact" class="mobile-nav-link px-4 py-3 rounded-xl font-semibold text-slate-800 hover:bg-slate-100">Contact</a>
+        <a href="#contact" class="mobile-nav-link mt-2 px-4 py-3 rounded-xl bg-navy text-white text-center font-bold shadow">Get Quote</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="home" class="relative hero-pattern text-white overflow-hidden">
+      <div class="hidden lg:block absolute -right-24 -bottom-24 w-96 h-96 rounded-3xl rotate-45 gold-diagonal opacity-20 pointer-events-none"></div>
+      <div class="hidden lg:block absolute right-10 top-12 w-32 h-32 rounded-2xl rotate-12 border-4 border-gold/30 pointer-events-none"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-28 relative z-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+          <!-- Hero Text Column -->
+          <div class="lg:col-span-7 space-y-6">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-gold/40 text-gold text-xs sm:text-sm font-bold tracking-wide">
+              <span class="w-2 h-2 rounded-full bg-gold animate-pulse"></span>
+              EST. 2014 &bull; NASHIK, MAHARASHTRA, INDIA
+            </div>
+
+            <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight">
+              Manufacturer of Complete Range of <span class="text-gold">Modern &amp; Unique</span> Poultry Equipments
+            </h1>
+
+            <p class="text-base sm:text-lg text-slate-200 max-w-2xl leading-relaxed">
+              We take care of your need! Trusted partner in poultry equipment since 2014—delivering durable, innovative, and farm-ready solutions across India.
+            </p>
+
+            <div class="flex flex-wrap gap-3 pt-1">
+              <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white/10 border border-white/15 text-sm font-semibold">
+                <span class="text-gold">✓</span> Healthy Birds
+              </span>
+              <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white/10 border border-white/15 text-sm font-semibold">
+                <span class="text-gold">✓</span> Better Growth
+              </span>
+              <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white/10 border border-white/15 text-sm font-semibold">
+                <span class="text-gold">✓</span> Higher Profit
+              </span>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-3.5 pt-2">
+              <a href="#products" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-gold text-navy font-extrabold text-sm sm:text-base shadow-lg hover:bg-gold-bright active:scale-95 transition-all">
+                Explore Products
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+              </a>
+              <a href="#contact" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-white/15 border border-white/30 text-white font-bold text-sm sm:text-base hover:bg-white/25 active:scale-95 transition-all">
+                Contact / Inquire
+              </a>
+            </div>
+
+            <!-- Quick Directory Links (IndiaMART & Justdial) -->
+            <div class="pt-3 flex flex-wrap items-center gap-3 text-sm">
+              <span class="text-slate-300 font-medium">Also available on:</span>
+              <a href="https://www.indiamart.com/kavyaequipments/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#00A99D] text-white font-bold shadow hover:opacity-90 transition-opacity">
+                <span>IndiaMART</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+              </a>
+              <a href="https://www.justdial.com/Nashik/Sg-Equipments-Midc-Ambad/0253PX253-X253-210702133058-Y9V3_BZDET" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#FF6600] text-white font-bold shadow hover:opacity-90 transition-opacity">
+                <span>Justdial</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Hero Right Visual Summary Card -->
+          <div class="lg:col-span-5">
+            <div class="bg-white rounded-3xl p-6 sm:p-8 text-slate-800 shadow-2xl border-4 border-gold/80">
+              <div class="flex items-center justify-between border-b border-slate-100 pb-4 mb-5">
+                <div>
+                  <p class="text-xs font-bold uppercase tracking-wider text-brandRed">Product Catalog Highlights</p>
+                  <h2 class="text-xl font-extrabold text-navy">Complete Farm Solutions</h2>
+                </div>
+                <span class="px-3 py-1 rounded-full bg-gold-soft text-navy text-xs font-extrabold">40+ Products</span>
+              </div>
+
+              <div class="grid grid-cols-2 gap-3 mb-6">
+                <div class="p-3.5 rounded-2xl bg-[#F8F9FA] border border-slate-100">
+                  <p class="text-2xl font-extrabold text-navy">12+</p>
+                  <p class="text-xs font-semibold text-slate-600 mt-0.5">Years Experience (Since 2014)</p>
+                </div>
+                <div class="p-3.5 rounded-2xl bg-[#F8F9FA] border border-slate-100">
+                  <p class="text-2xl font-extrabold text-navy">6</p>
+                  <p class="text-xs font-semibold text-slate-600 mt-0.5">Core Equipment Categories</p>
+                </div>
+                <div class="p-3.5 rounded-2xl bg-[#F8F9FA] border border-slate-100">
+                  <p class="text-2xl font-extrabold text-brandRed">Nashik</p>
+                  <p class="text-xs font-semibold text-slate-600 mt-0.5">MIDC Ambad Manufacturing Hub</p>
+                </div>
+                <div class="p-3.5 rounded-2xl bg-[#F8F9FA] border border-slate-100">
+                  <p class="text-2xl font-extrabold text-emerald-700">100%</p>
+                  <p class="text-xs font-semibold text-slate-600 mt-0.5">Dedicated After-Sales Support</p>
+                </div>
+              </div>
+
+              <div class="rounded-2xl bg-navy text-white p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div>
+                  <p class="text-xs text-gold font-bold uppercase">Factory Direct Support</p>
+                  <p class="text-sm font-bold">+91 98231 33397 &bull; +91 99231 93397</p>
+                </div>
+                <div class="flex items-center gap-2 shrink-0">
+                  <a href="https://wa.me/919823133397?text=Hello%20S.G.%20Equipments%2C%20I%20would%20like%20to%20inquire%20about%20your%20poultry%20equipments." target="_blank" rel="noopener noreferrer" class="px-3 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white text-xs font-bold transition-colors">
+                    WA 1
+                  </a>
+                  <a href="https://wa.me/919923193397?text=Hello%20S.G.%20Equipments%2C%20I%20would%20like%20to%20inquire%20about%20your%20poultry%20equipments." target="_blank" rel="noopener noreferrer" class="px-3 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition-colors">
+                    WA 2
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT US SECTION ==================== -->
+    <section id="about" class="py-16 sm:py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="max-w-3xl mx-auto text-center mb-12">
+          <span class="inline-block px-3.5 py-1 rounded-full bg-gold-soft text-navy text-xs font-extrabold uppercase tracking-wider mb-3">About S.G. Equipments</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-navy tracking-tight">Your Trusted Partner in Poultry Equipment</h2>
+          <p class="mt-4 text-slate-600 text-base sm:text-lg leading-relaxed">
+            Since 2014, S.G. Equipments has been one of the most innovative poultry equipment manufacturing companies based in Nashik, Maharashtra—catering to the evolving demands of poultry farmers and serving as a reliable partner in their development and growth.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
+          <div class="rounded-3xl bg-[#F8F9FA] p-7 sm:p-8 border border-slate-200 hover:border-gold transition-colors shadow-sm">
+            <div class="w-12 h-12 rounded-2xl bg-navy text-gold flex items-center justify-center mb-5 shadow">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+              </svg>
+            </div>
+            <h3 class="text-xl font-extrabold text-navy mb-2">Our Vision</h3>
+            <p class="text-slate-600 leading-relaxed">
+              We manufacture high-quality, innovative, long-lasting, and highly efficient poultry equipment that sets industry standards. We are equally committed to delivering prompt, dependable after-sales service and support to every poultry farmer.
+            </p>
+          </div>
+
+          <div class="rounded-3xl bg-[#F8F9FA] p-7 sm:p-8 border border-slate-200 hover:border-gold transition-colors shadow-sm">
+            <div class="w-12 h-12 rounded-2xl bg-brandRed text-white flex items-center justify-center mb-5 shadow">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+              </svg>
+            </div>
+            <h3 class="text-xl font-extrabold text-navy mb-2">Our Mission</h3>
+            <p class="text-slate-600 leading-relaxed">
+              Our wider range of poultry equipment with innovative ideas helps farmers achieve their production goals on time. Our R&amp;D department works continuously for the betterment and modernization of the poultry industry.
+            </p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+          <div class="rounded-2xl bg-gold-soft/70 border border-gold/40 p-6 flex items-center gap-4">
+            <div class="w-14 h-14 rounded-2xl bg-gold text-navy flex items-center justify-center shrink-0 shadow-sm text-2xl font-bold" aria-hidden="true">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+            </div>
+            <div>
+              <h4 class="text-lg font-extrabold text-navy">Healthy Birds</h4>
+              <p class="text-sm text-slate-600">Hygienic drinking, feeding, and climate control systems.</p>
+            </div>
+          </div>
+
+          <div class="rounded-2xl bg-gold-soft/70 border border-gold/40 p-6 flex items-center gap-4">
+            <div class="w-14 h-14 rounded-2xl bg-gold text-navy flex items-center justify-center shrink-0 shadow-sm" aria-hidden="true">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg>
+            </div>
+            <div>
+              <h4 class="text-lg font-extrabold text-navy">Better Growth</h4>
+              <p class="text-sm text-slate-600">Uniform feed &amp; water access for optimal flock development.</p>
+            </div>
+          </div>
+
+          <div class="rounded-2xl bg-gold-soft/70 border border-gold/40 p-6 flex items-center gap-4">
+            <div class="w-14 h-14 rounded-2xl bg-gold text-navy flex items-center justify-center shrink-0 shadow-sm font-extrabold text-2xl" aria-hidden="true">
+              ₹
+            </div>
+            <div>
+              <h4 class="text-lg font-extrabold text-navy">Higher Profit</h4>
+              <p class="text-sm text-slate-600">Reduced feed wastage, durable build &amp; lower operating costs.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== INTERACTIVE PRODUCT CATALOG ==================== -->
+    <section id="products" class="py-16 sm:py-20 bg-[#F8F9FA] border-t border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
+          <div>
+            <span class="inline-block px-3.5 py-1 rounded-full bg-navy/10 text-navy text-xs font-extrabold uppercase tracking-wider mb-3">Our Product Range</span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-navy tracking-tight">Interactive Product Catalog</h2>
+            <p class="mt-2 text-slate-600 text-sm sm:text-base max-w-2xl">
+              Browse by category or search by product name. Click <strong>"Inquire"</strong> on any item to auto-fill the quote form below.
+            </p>
+          </div>
+
+          <div class="w-full md:w-80 relative">
+            <svg class="w-5 h-5 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11A6 6 0 115 11a6 6 0 0112 0z"/>
+            </svg>
+            <input
+              id="product-search"
+              type="text"
+              placeholder="Search drinkers, brooders, crates..."
+              class="w-full pl-11 pr-4 py-3 rounded-xl bg-white border border-slate-300 text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-navy focus:border-navy shadow-sm"
+            />
+          </div>
+        </div>
+
+        <div id="category-tabs" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-2 mb-8"></div>
+
+        <div class="flex items-center justify-between mb-5 text-xs sm:text-sm font-semibold text-slate-500">
+          <span id="results-count">Showing all products</span>
+          <button id="reset-filters-btn" type="button" class="hidden text-brandRed hover:underline font-bold">Reset Filters</button>
+        </div>
+
+        <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5"></div>
+
+        <div id="no-products-state" class="hidden text-center py-14 bg-white rounded-3xl border border-dashed border-slate-300">
+          <p class="text-lg font-bold text-navy">No matching products found</p>
+          <p class="text-sm text-slate-500 mt-1">Try a different keyword or select another category.</p>
+          <button id="empty-reset-btn" type="button" class="mt-4 px-5 py-2.5 rounded-xl bg-navy text-white text-sm font-bold hover:bg-navy-light">Show All Products</button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT & INQUIRY SECTION ==================== -->
+    <section id="contact" class="py-16 sm:py-20 bg-white border-t border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="max-w-3xl mx-auto text-center mb-12">
+          <span class="inline-block px-3.5 py-1 rounded-full bg-gold-soft text-navy text-xs font-extrabold uppercase tracking-wider mb-3">Get In Touch</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-navy tracking-tight">Contact Us &amp; Request a Quote</h2>
+          <p class="mt-3 text-slate-600 text-base">
+            Have a question about pricing, bulk orders, or farm setup? Submit your details and our team will contact you promptly.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+          <div class="lg:col-span-5 space-y-5">
+
+            <div class="rounded-3xl bg-[#F8F9FA] p-6 border border-slate-200 shadow-sm">
+              <div class="flex items-start gap-4">
+                <div class="w-11 h-11 rounded-2xl bg-navy text-gold flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a2 2 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z"/>
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="text-base font-extrabold text-navy">Factory Address (Nashik)</h3>
+                  <p class="text-sm text-slate-600 mt-1 leading-relaxed">
+                    Plot No. B-19/14, Coca-Cola Compound, Near Gateway Hotel, MIDC, Ambad, Nashik - 422 010, Maharashtra, India.
+                  </p>
+                  <div class="mt-3 flex flex-wrap gap-2 text-xs font-bold text-navy">
+                    <a href="tel:+919823133397" class="px-2.5 py-1 rounded-lg bg-white border border-slate-200 hover:border-navy">+91 98231 33397</a>
+                    <a href="tel:+919923193397" class="px-2.5 py-1 rounded-lg bg-white border border-slate-200 hover:border-navy">+91 99231 93397</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="rounded-3xl bg-[#F8F9FA] p-6 border border-slate-200 shadow-sm space-y-2.5 text-sm">
+              <div class="flex items-center gap-3">
+                <span class="font-bold text-navy w-20">Email:</span>
+                <a href="mailto:sgequipments1@gmail.com" class="text-slate-700 font-semibold hover:text-brandRed break-all">sgequipments1@gmail.com</a>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="font-bold text-navy w-20">Website:</span>
+                <a href="https://www.sgequipments.co.in" target="_blank" rel="noopener noreferrer" class="text-slate-700 font-semibold hover:text-navy">www.sgequipments.co.in</a>
+              </div>
+            </div>
+
+            <div class="space-y-3 pt-1">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <a href="https://wa.me/919823133397?text=Hello%20S.G.%20Equipments%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20poultry%20equipments." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-3.5 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold shadow-md transition-all active:scale-95">
+                  WhatsApp 98231 33397
+                </a>
+                <a href="https://wa.me/919923193397?text=Hello%20S.G.%20Equipments%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20poultry%20equipments." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-3.5 rounded-2xl bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-bold shadow-md transition-all active:scale-95">
+                  WhatsApp 99231 93397
+                </a>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <a href="https://www.indiamart.com/kavyaequipments/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-2xl bg-[#00A99D] hover:opacity-90 text-white text-sm font-bold shadow transition-all">
+                  View on IndiaMART
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                </a>
+                <a href="https://www.justdial.com/Nashik/Sg-Equipments-Midc-Ambad/0253PX253-X253-210702133058-Y9V3_BZDET" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-2xl bg-[#FF6600] hover:opacity-90 text-white text-sm font-bold shadow transition-all">
+                  Find on Justdial
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7">
+            <div class="rounded-3xl bg-[#F8F9FA] p-6 sm:p-8 border border-slate-200 shadow-sm">
+              <h3 class="text-xl sm:text-2xl font-extrabold text-navy mb-1">Request a Quote / Callback</h3>
+              <p class="text-sm text-slate-600 mb-6">Fill out your requirements below and we will get back to you shortly.</p>
+
+              <form id="inquiry-form" action="#" method="POST" class="space-y-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="full-name" class="block text-xs font-bold uppercase tracking-wide text-slate-700 mb-1.5">Full Name *</label>
+                    <input id="full-name" name="name" type="text" required placeholder="Enter your full name" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-navy" />
+                  </div>
+                  <div>
+                    <label for="phone" class="block text-xs font-bold uppercase tracking-wide text-slate-700 mb-1.5">Phone / WhatsApp Number *</label>
+                    <input id="phone" name="phone" type="tel" required placeholder="+91 98231 33397" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-navy" />
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="city" class="block text-xs font-bold uppercase tracking-wide text-slate-700 mb-1.5">City / State *</label>
+                    <input id="city" name="city" type="text" required placeholder="e.g., Nashik, Maharashtra" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-navy" />
+                  </div>
+                  <div>
+                    <label for="customer-type" class="block text-xs font-bold uppercase tracking-wide text-slate-700 mb-1.5">Customer Type</label>
+                    <select id="customer-type" name="customer_type" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-navy">
+                      <option value="Poultry Farmer">Poultry Farmer</option>
+                      <option value="Dealer / Distributor">Dealer / Distributor</option>
+                      <option value="Commercial Farm">Commercial Farm</option>
+                      <option value="Other">Other</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="product-interest" class="block text-xs font-bold uppercase tracking-wide text-slate-700 mb-1.5">Product(s) Interested In</label>
+                  <input id="product-interest" name="products" type="text" placeholder="e.g., Jumbo Drinker, LPG Space Heater, EC System" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-navy" />
+                </div>
+
+                <div>
+                  <label for="message" class="block text-xs font-bold uppercase tracking-wide text-slate-700 mb-1.5">Message / Quantity Details</label>
+                  <textarea id="message" name="message" rows="4" placeholder="Tell us your bird capacity, quantity needed, or any questions..." class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-navy"></textarea>
+                </div>
+
+                <button type="submit" class="w-full py-3.5 px-6 rounded-xl bg-navy hover:bg-navy-light text-white font-extrabold text-sm sm:text-base shadow-lg active:scale-[0.99] transition-all">
+                  Submit Inquiry (Opens WhatsApp)
+                </button>
+              </form>
+
+              <div id="form-success" class="hidden mt-5 rounded-2xl bg-emerald-50 border border-emerald-200 p-4 text-emerald-900">
+                <div class="flex items-start gap-3">
+                  <span class="w-6 h-6 rounded-full bg-emerald-600 text-white flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">✓</span>
+                  <div>
+                    <p class="font-bold text-sm">Thank you! Your inquiry has been prepared.</p>
+                    <p class="text-xs text-emerald-800 mt-1" id="form-success-details">Our team will contact you shortly on your phone/WhatsApp number.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-navy text-slate-200 pt-12 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-white/10">
+        <div>
+          <!-- Full Logo (logo2) in footer -->
+          <div class="inline-flex items-center bg-white rounded-2xl px-3.5 py-2 shadow-md mb-3">
+            <img
+              src="logo2.jpg"
+              alt="S.G. Equipments - Manufacturer of Modern & Unique Poultry Equipments"
+              class="h-14 sm:h-16 w-auto object-contain"
+              onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='logo2.jpeg';}else{this.style.display='none';this.nextElementSibling.style.display='block';}"
+            />
+            <span class="hidden text-xl font-extrabold text-brandRed tracking-tight px-1">S.G. Equipments</span>
+          </div>
+          <p class="text-sm text-slate-300 mt-2 leading-relaxed">
+            Manufacturer of Complete Range of Modern &amp; Unique Poultry Equipments. Serving poultry farmers with trust &amp; innovation since 2014.
+          </p>
+        </div>
+        <div>
+          <h4 class="text-sm font-bold uppercase tracking-wider text-white mb-3">Quick Links</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#home" class="hover:text-gold transition-colors">Home</a></li>
+            <li><a href="#about" class="hover:text-gold transition-colors">About Us</a></li>
+            <li><a href="#products" class="hover:text-gold transition-colors">Product Catalog</a></li>
+            <li><a href="#contact" class="hover:text-gold transition-colors">Contact &amp; Inquiry</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-sm font-bold uppercase tracking-wider text-white mb-3">Connect With Us</h4>
+          <p class="text-sm text-slate-300">MIDC Ambad, Nashik - 422 010, Maharashtra</p>
+          <p class="text-sm text-slate-300 mt-1">Email: sgequipments1@gmail.com</p>
+          <p class="text-sm text-slate-300 mt-1">WhatsApp: +91 98231 33397 / +91 99231 93397</p>
+        </div>
+      </div>
+      <div class="pt-6 text-center text-xs sm:text-sm text-slate-400">
+        &copy; 2026 S.G. Equipments. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== FLOATING WHATSAPP BUTTON ==================== -->
+  <a
+    href="https://wa.me/919823133397?text=Hello%20S.G.%20Equipments%2C%20I%20would%20like%20to%20know%20more%20about%20your%20products."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat with S.G. Equipments on WhatsApp"
+    class="fixed bottom-5 right-5 z-40 w-14 h-14 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white shadow-xl flex items-center justify-center transition-transform hover:scale-110 active:scale-95"
+  >
+    <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.42 1.3-1.95 1.38-.5.07-1.13.1-1.82-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-3 0-1.43.75-2.13 1.02-2.42.26-.29.58-.36.77-.36.19 0 .38 0 .55.01.18.01.42-.07.65.49.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.14-.3.3-.13.59.17.29.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.35 1.45.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.19-.29.38-.24.65-.14.27.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z"/>
+    </svg>
+  </a>
+
+  <!-- ==================== TECHNICAL SPECS MODAL ==================== -->
+  <div id="specs-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/60 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="bg-white rounded-3xl max-w-xl w-full shadow-2xl overflow-hidden border border-slate-200">
+      <div class="bg-navy text-white px-6 py-4 flex items-center justify-between">
+        <div>
+          <span id="modal-category" class="text-[11px] font-bold uppercase tracking-wider text-gold">Specifications</span>
+          <h3 id="modal-title" class="text-lg sm:text-xl font-extrabold">Product Name</h3>
+        </div>
+        <button id="close-modal-btn" type="button" aria-label="Close modal" class="p-2 rounded-xl hover:bg-white/10 transition-colors">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="p-6 max-h-[65vh] overflow-y-auto specs-scroll">
+        <div id="modal-image-wrap" class="hidden w-full h-48 rounded-2xl bg-slate-50 border border-slate-200 mb-4 p-2 flex items-center justify-center">
+          <img id="modal-image" src="" alt="" class="max-h-full max-w-full object-contain" />
+        </div>
+        <p id="modal-desc" class="text-sm text-slate-600 mb-4"></p>
+        <div id="modal-specs-table" class="rounded-2xl border border-slate-200 overflow-hidden"></div>
+      </div>
+      <div class="bg-slate-50 px-6 py-4 border-t border-slate-200 flex items-center justify-end gap-3">
+        <button id="modal-close-footer" type="button" class="px-4 py-2.5 rounded-xl border border-slate-300 text-sm font-bold text-slate-700 hover:bg-slate-100">Close</button>
+        <button id="modal-inquire-btn" type="button" class="px-5 py-2.5 rounded-xl bg-navy text-white text-sm font-bold hover:bg-navy-light shadow">Inquire About This Product</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== JAVASCRIPT LOGIC ==================== -->
+  <script>
+    const PRIMARY_WHATSAPP = '919823133397';
+
+    const categories = [
+      'All',
+      'Drinkers',
+      'Feeders',
+      'Brooders & Heaters',
+      'Automation & Systems',
+      'Crates & Trays',
+      'Tools & Accessories',
+    ];
+
+    const products = [
+      { name: 'King Size Jumbo Drinker', category: 'Drinkers', desc: 'Heavy-duty automatic bell drinker designed for large flocks with steady water flow.' },
+      { name: 'Jumbo Drinker-SB', category: 'Drinkers', desc: 'Reliable hanging jumbo drinker engineered for minimal spillage and clean litter.' },
+      { name: 'King Size Jumbo Deluxe Drinker', category: 'Drinkers', desc: 'Premium deluxe automatic drinker with balanced ballast and durable valve system.' },
+      { name: 'Big Bell Drinker', category: 'Drinkers', desc: 'Wide-rim automatic bell drinker providing easy water access for growing broilers & layers.' },
+      { name: 'Grower Drinker (10 Ltr.)', category: 'Drinkers', desc: '10-liter high-capacity manual drinker ideal for grower birds.' },
+      { name: 'Chick Drinker (4.5 Ltr. & 3 Ltr.)', category: 'Drinkers', desc: 'Available in 4.5 Ltr. and 3 Ltr. sizes with stable base for young chicks.' },
+      { name: 'Chick Drinker (3 Ltr.)', category: 'Drinkers', desc: 'Compact 3-liter chick drinker ensuring hygienic water supply from day one.' },
+      { name: 'Baby Cage Drinker & Feeder', category: 'Drinkers', desc: 'Dual compact drinker and feeder combo tailored for baby chicks in cages.' },
+      { name: 'PVC Layer Drinking & Feeding Channel', category: 'Drinkers', desc: 'Durable extruded PVC channels for smooth layer cage watering and feeding.' },
+
+      { name: 'Feeder', category: 'Feeders', desc: 'Standard hanging poultry feeder with anti-waste grill to reduce feed loss.' },
+      { name: 'Chick Feeder', category: 'Feeders', desc: 'Low-height feeder designed for day-old to young chicks for easy access.' },
+      { name: 'Jumbo Chick Feeder', category: 'Feeders', desc: 'High-capacity chick feeder supporting uniform feeding across larger broods.' },
+      { name: 'Parent Feeder (Male & Female)', category: 'Feeders', desc: 'Specialized breeder feeders engineered separately for male and female parent stock.' },
+      { name: 'Chick Feeding Tray', category: 'Feeders', desc: 'Bright yellow wide feeding tray attracting chicks to start feeding immediately.' },
+
+      {
+        name: 'LPG Space Heater',
+        category: 'Brooders & Heaters',
+        desc: 'Rustproof GP sheet LP Gas space heater covering 33,000 CFT with capacity up to 15,000 day-old chicks.',
+        specs: [
+          ['Size', '630L × 490W × 760H mm (25" × 19" × 30")'],
+          ['Fuel', 'LP Gas'],
+          ['Temperature', '28–30°C'],
+          ['Weight', '50 kg'],
+          ['Country of Origin', 'Made in India'],
+          ['Brooding Area Coverage', '33,000 CFT (140\' L × 30\' W × 8\' H)'],
+          ['Electric Motor', '1/2 HP, 1-Phase, 1440 RPM, 1.7 Amp'],
+          ['AC Supply', '220V, Single Phase, 4 Amps'],
+          ['Temp. at Outlet', '140°C'],
+          ['Temp. Sensor Type', 'PT-100'],
+          ['Ventilation (Air Required)', '1000 CFM (1700 m³/hr)'],
+          ['Body Material', 'Rustproof GP Sheet'],
+          ['Brooding Capacity', '15,000 day-old chicks'],
+        ],
+      },
+      {
+        name: 'Electric Brooders (9KW & 5KW)',
+        category: 'Brooders & Heaters',
+        desc: 'Controlled electric poultry heating units available in 9KW and 5KW capacities.',
+        specs: [
+          ['Electric Brooder - 9KW', '380–415V, 50Hz | Output: 52/4500/9000W | Airflow: 980 m³/hr | 4,500–5,000 Birds'],
+          ['Electric Brooder - 5KW', '380–415V, 50Hz | Output: 40/2500/5000W | Airflow: 388 m³/hr | 2,500–3,000 Birds'],
+        ],
+      },
+      {
+        name: 'Poultry Diesel Brooders (60KW / 30KW / 20KW)',
+        category: 'Brooders & Heaters',
+        desc: 'High-output diesel heating systems for large-scale poultry brooding operations.',
+        specs: [
+          ['Diesel Brooder - 60KW', '220–240V, 50Hz | Airflow: 1300 m³/hr | Tank: 41L | 6.5 L/hr | 6,000–8,000 Birds'],
+          ['Diesel Brooder - 30KW', '220–240V, 50Hz | Airflow: 730 m³/hr | Tank: 38L | 3.0 L/hr | 4,000–5,000 Birds'],
+          ['Diesel Brooder - 20KW', '220–240V, 50Hz | Airflow: 730 m³/hr | Tank: 38L | 3.0 L/hr | 3,000–3,500 Birds'],
+        ],
+      },
+      {
+        name: 'Gas Brooders (35KW & 50KW)',
+        category: 'Brooders & Heaters',
+        desc: 'Efficient gas-powered heating units maintaining consistent warmth during critical brooding.',
+        specs: [
+          ['Gas Brooder - 35KW', '220–240V, 50Hz | Fuel: 1.8–2.5 kg/h | Airflow: 650 m³/hr | 1,500–2,500 Birds'],
+          ['Gas Brooder - 50KW', '220–240V, 50Hz | Fuel: 1.8–2.5 kg/h | Airflow: 650 m³/hr | 3,000–4,000 Birds'],
+        ],
+      },
+      { name: 'Traditional Electric Brooder', category: 'Brooders & Heaters', desc: 'Hanging dome-style electric brooder for reliable localized warmth.' },
+      { name: 'Traditional Gas Brooder', category: 'Brooders & Heaters', desc: 'Hanging dome-style gas brooder for energy-efficient chick brooding.' },
+
+      { name: 'Nipple Drinking Systems', category: 'Automation & Systems', desc: 'Automated pipe-and-nipple water delivery ensuring hygienic, controlled drinking for every bird.', featured: true },
+      { name: 'Auto Pan Feeding Systems', category: 'Automation & Systems', desc: 'Mechanized hopper, pipe, motor, control box, and feed pans for uniform growth and minimal wastage.', featured: true },
+      { name: 'Poultry Curtain Systems', category: 'Automation & Systems', desc: 'Precision winch-operated curtains regulating shed temperature, airflow, weather & biosecurity protection.', featured: true },
+      { name: 'EC System (Environmental Control)', category: 'Automation & Systems', desc: 'Automated climate control for closed, insulated poultry houses managing temp, humidity, ventilation & lighting.', featured: true },
+      {
+        name: 'Poultry Fan (36")',
+        category: 'Automation & Systems',
+        desc: 'High-volume ventilation fan engineered for air quality and temperature control inside poultry sheds.',
+        specs: [
+          ['Size', '36"'],
+          ['Power Source', 'Electricity'],
+          ['Power', '370W'],
+          ['Mounting Type', 'Hanging / Stand'],
+          ['Fan Speed', '925 RPM'],
+          ['Colour', 'Black'],
+        ],
+      },
+
+      { name: 'Chick Transport Crate (2 & 4 Compartment)', category: 'Crates & Trays', desc: 'Ventilated plastic crates designed for safe, stress-free day-old chick transport.' },
+      { name: 'Live Birds Transport Crate', category: 'Crates & Trays', desc: 'Heavy-duty stackable crate built for secure transport of live broilers and layers.' },
+      { name: 'Chick Guard', category: 'Crates & Trays', desc: 'Protective brooding circle barrier with support stands to keep chicks near heat & feed.' },
+      { name: 'Commercial Egg Tray', category: 'Crates & Trays', desc: 'Durable interlocking plastic trays for safe commercial egg collection and storage.' },
+      { name: 'Breeder Egg Tray', category: 'Crates & Trays', desc: 'Specialized tray protecting fertile breeder eggs from cracks during handling.' },
+      { name: 'Cage Matt', category: 'Crates & Trays', desc: 'Easy-to-clean mesh matting providing foot comfort and hygiene inside cages.' },
+
+      { name: 'Poultry Mug', category: 'Tools & Accessories', desc: 'Graduated plastic measuring mug for accurate medicine and supplement mixing.' },
+      { name: 'Poultry Scoop', category: 'Tools & Accessories', desc: 'Sturdy yellow feed scoop designed for quick, spill-free feed handling.' },
+      { name: 'Debeaker Machine', category: 'Tools & Accessories', desc: 'Electric beak trimming machine for safe and efficient poultry management.' },
+      { name: 'Temperature Humidity Meter', category: 'Tools & Accessories', desc: 'Digital hygrometer & thermometer for real-time shed climate monitoring.' },
+      { name: 'Laser Infrared Temperature Gun', category: 'Tools & Accessories', desc: 'Non-contact IR thermometer for instant litter, brooder, and shed surface readings.' },
+      { name: 'Portable Hanging Weighing Scale', category: 'Tools & Accessories', desc: 'Compact digital hanging scale for accurate live bird weight checks.' },
+      { name: 'Sprinkler', category: 'Tools & Accessories', desc: 'Roof/shed cooling sprinklers helping lower ambient heat during summer.' },
+      { name: 'Foggers', category: 'Tools & Accessories', desc: 'Fine-mist cooling foggers and nozzles for effective humidity and heat control.' },
+      { name: 'Flame Gun', category: 'Tools & Accessories', desc: 'High-heat disinfection flame gun for thorough shed sanitization between batches.' },
+      { name: 'Pulley & Winch', category: 'Tools & Accessories', desc: 'Heavy-duty pulleys and manual winches for curtain and line lifting.' },
+      { name: 'Nipple Winch & Feeding Winch', category: 'Tools & Accessories', desc: 'Geared winches built for smooth height adjustment of drinker and feeder lines.' },
+      { name: 'Vaccinator', category: 'Tools & Accessories', desc: 'Precision poultry vaccinator tool for accurate and efficient flock vaccination.' },
+      { name: 'Rubber Finger', category: 'Tools & Accessories', desc: 'Flexible, wear-resistant rubber plucking fingers for poultry processing.' },
+      { name: 'Raking Machine', category: 'Tools & Accessories', desc: 'Manual litter raking tool to aerate bedding and maintain dry, healthy flooring.' },
+    ];
+
+    // Exact filenames uploaded in kavyarmishra2005-glitch/sg-equipments-
+    const productImageMap = {
+      'King Size Jumbo Drinker': ['KINZ SIZE JUMBO DRINKER FULL SET.jpeg'],
+      'Jumbo Drinker-SB': ['JUMBO DRINKER FULL SET - SB.jpeg'],
+      'King Size Jumbo Deluxe Drinker': ['JUMBO DELUXE DRINKER FULL SET.jpeg'],
+      'Big Bell Drinker': ['BIG BELL DRINKER FULL SET.jpeg'],
+      'Grower Drinker (10 Ltr.)': ['GROWER DRINKER + STAND 10 LTR.jpeg'],
+      'Chick Drinker (4.5 Ltr. & 3 Ltr.)': ['CHICK DRINKER + STAND 3 & 4.5 LTR.jpg'],
+      'Chick Drinker (3 Ltr.)': ['CHICK DRINKER + STAND 3 LTR SG.JPG'],
+      'Baby Cage Drinker & Feeder': ['Baby Cage Feeder & Drinker.jpeg'],
+      'PVC Layer Drinking & Feeding Channel': ['PVC LAYER DRINKING & FIDER CHANNEL.jpg'],
+      'Feeder': ['FEEDER FULL SET.jpg'],
+      'Chick Feeder': ['CHICK FEEDER FULL SET.jpeg'],
+      'Jumbo Chick Feeder': ['JUMBO CHICK FEEDER FULL SET.jpeg'],
+      'Parent Feeder (Male & Female)': ['PARENT FEEDER MALE & FEMALE.jpg'],
+      'Chick Feeding Tray': ['CHICK FEEDING PLATE.jpeg'],
+      'LPG Space Heater': ['LPG Space Heater.jpeg'],
+      'Electric Brooders (9KW & 5KW)': ['ELECTRIC BROODER 9kW and 5kW.jpg', 'ELECTRIC BROODER WITH FAN.jpg'],
+      'Poultry Diesel Brooders (60KW / 30KW / 20KW)': ['poultry-diesel-brooder- 60kW, 30kW and 20kW.jpg', 'poultry-diesel-brooder- 60kW, 30kW and 20kW.jpeg'],
+      'Gas Brooders (35KW & 50KW)': ['GAS BROODER 50 KW and 35KW.JPG', 'GAS BROODER 2000 BIRDS.jpg', 'GAS BROODER 750 TO 1000 BIRDS.jpg'],
+      'Traditional Electric Brooder': ['ELECTRIC BROODER.jpg'],
+      'Nipple Drinking Systems': ['Nipple Drinking System.jpeg', 'NIPPLE LINE.jpg', 'NIPPLE ROUND DRINKER CUP.jpeg', 'CLAMP & NIPPLE DRINKER SQUARE CUP.jpg'],
+      'Poultry Curtain Systems': ['Curtain System.jpeg'],
+      'Poultry Fan (36")': ['36 INCH FAN.jpg'],
+      'Nipple Winch & Feeding Winch': ['NIPPLE LINE WINCH 1.JPG'],
+    };
+
+    function attachProductImage(imgEl, productName, wrapperEl) {
+      const base = (productName || '').trim();
+      const mapped = productImageMap[base] || [];
+      const fallback = [
+        base + '.jpg',
+        base + '.jpeg',
+        base + '.JPG',
+        base + '.JPEG',
+      ];
+      const candidates = [...new Set([...mapped, ...fallback])];
+      let idx = 0;
+      imgEl.onerror = () => {
+        idx += 1;
+        if (idx < candidates.length) {
+          imgEl.src = encodeURI(candidates[idx]);
+        } else if (wrapperEl) {
+          wrapperEl.style.display = 'none';
+        }
+      };
+      imgEl.src = encodeURI(candidates[0]);
+    }
+
+    let activeCategory = 'All';
+    let searchQuery = '';
+    let currentModalProduct = null;
+
+    const tabsContainer = document.getElementById('category-tabs');
+    const gridContainer = document.getElementById('products-grid');
+    const searchInput = document.getElementById('product-search');
+    const resultsCount = document.getElementById('results-count');
+    const noProductsState = document.getElementById('no-products-state');
+    const resetFiltersBtn = document.getElementById('reset-filters-btn');
+    const emptyResetBtn = document.getElementById('empty-reset-btn');
+    const productInterestInput = document.getElementById('product-interest');
+
+    const specsModal = document.getElementById('specs-modal');
+    const modalImageWrap = document.getElementById('modal-image-wrap');
+    const modalImage = document.getElementById('modal-image');
+    const modalTitle = document.getElementById('modal-title');
+    const modalCategory = document.getElementById('modal-category');
+    const modalDesc = document.getElementById('modal-desc');
+    const modalSpecsTable = document.getElementById('modal-specs-table');
+    const closeModalBtn = document.getElementById('close-modal-btn');
+    const modalCloseFooter = document.getElementById('modal-close-footer');
+    const modalInquireBtn = document.getElementById('modal-inquire-btn');
+
+    function renderTabs() {
+      tabsContainer.innerHTML = '';
+      categories.forEach((cat) => {
+        const isActive = cat === activeCategory;
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.textContent = cat;
+        btn.className = isActive
+          ? 'shrink-0 px-4 py-2.5 rounded-xl text-sm font-bold bg-navy text-white shadow-sm transition-all'
+          : 'shrink-0 px-4 py-2.5 rounded-xl text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:border-navy hover:text-navy transition-all';
+        btn.addEventListener('click', () => {
+          activeCategory = cat;
+          renderTabs();
+          renderProducts();
+        });
+        tabsContainer.appendChild(btn);
+      });
+    }
+
+    function getBadgeClasses(category) {
+      switch (category) {
+        case 'Drinkers': return 'bg-sky-50 text-sky-800 border-sky-200';
+        case 'Feeders': return 'bg-amber-50 text-amber-800 border-amber-200';
+        case 'Brooders & Heaters': return 'bg-red-50 text-brandRed border-red-200';
+        case 'Automation & Systems': return 'bg-indigo-50 text-navy border-indigo-200';
+        case 'Crates & Trays': return 'bg-emerald-50 text-emerald-800 border-emerald-200';
+        default: return 'bg-slate-100 text-slate-700 border-slate-200';
+      }
+    }
+
+    function renderProducts() {
+      const q = searchQuery.trim().toLowerCase();
+      const filtered = products.filter((p) => {
+        const matchesCat = activeCategory === 'All' || p.category === activeCategory;
+        const matchesQuery =
+          !q ||
+          p.name.toLowerCase().includes(q) ||
+          p.category.toLowerCase().includes(q) ||
+          p.desc.toLowerCase().includes(q);
+        return matchesCat && matchesQuery;
+      });
+
+      resultsCount.textContent = `Showing ${filtered.length} of ${products.length} product${filtered.length === 1 ? '' : 's'}`;
+      const isFiltered = activeCategory !== 'All' || q.length > 0;
+      resetFiltersBtn.classList.toggle('hidden', !isFiltered);
+
+      if (filtered.length === 0) {
+        gridContainer.innerHTML = '';
+        noProductsState.classList.remove('hidden');
+        return;
+      }
+
+      noProductsState.classList.add('hidden');
+      gridContainer.innerHTML = '';
+
+      filtered.forEach((product) => {
+        const card = document.createElement('div');
+        card.className = `rounded-2xl bg-white border ${product.featured ? 'border-gold shadow-md' : 'border-slate-200 shadow-sm'} p-5 flex flex-col justify-between hover:shadow-lg hover:border-navy/40 transition-all`;
+
+        const hasSpecs = Array.isArray(product.specs) && product.specs.length > 0;
+
+        card.innerHTML = `
+          <div>
+            <div class="product-img-wrap w-full h-36 rounded-xl bg-slate-50 border border-slate-100 mb-3 overflow-hidden flex items-center justify-center">
+              <img alt="${product.name}" loading="lazy" class="w-full h-full object-contain p-2" />
+            </div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="inline-block px-2.5 py-1 rounded-lg border text-[11px] font-bold ${getBadgeClasses(product.category)}">
+                ${product.category}
+              </span>
+              ${product.featured ? '<span class="px-2 py-0.5 rounded-md bg-gold text-navy text-[10px] font-extrabold uppercase">Featured</span>' : ''}
+            </div>
+            <h3 class="text-base font-extrabold text-navy leading-snug mb-2">${product.name}</h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-4">${product.desc}</p>
+          </div>
+          <div class="flex items-center gap-2 pt-2 border-t border-slate-100">
+            ${
+              hasSpecs
+                ? `<button type="button" class="specs-btn flex-1 px-3 py-2 rounded-xl border border-slate-300 text-xs font-bold text-slate-700 hover:bg-slate-100 transition-colors">View Specs</button>`
+                : ''
+            }
+            <button type="button" class="inquire-btn flex-1 px-3 py-2 rounded-xl bg-navy hover:bg-navy-light text-white text-xs font-bold shadow-sm transition-colors">
+              Inquire
+            </button>
+          </div>
+        `;
+
+        const imgEl = card.querySelector('.product-img-wrap img');
+        const imgWrap = card.querySelector('.product-img-wrap');
+        attachProductImage(imgEl, product.name, imgWrap);
+
+        card.querySelector('.inquire-btn').addEventListener('click', () => {
+          inquireProduct(product.name);
+        });
+
+        if (hasSpecs) {
+          card.querySelector('.specs-btn').addEventListener('click', () => {
+            openSpecsModal(product);
+          });
+        }
+
+        gridContainer.appendChild(card);
+      });
+    }
+
+    function inquireProduct(productName) {
+      productInterestInput.value = productName;
+      document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+      setTimeout(() => {
+        document.getElementById('full-name').focus();
+      }, 600);
+    }
+
+    function openSpecsModal(product) {
+      currentModalProduct = product;
+      modalCategory.textContent = product.category;
+      modalTitle.textContent = product.name;
+      modalDesc.textContent = product.desc;
+
+      modalImageWrap.classList.remove('hidden');
+      modalImage.alt = product.name;
+      attachProductImage(modalImage, product.name, modalImageWrap);
+
+      const rows = product.specs
+        .map(
+          ([label, val], i) => `
+          <div class="grid grid-cols-1 sm:grid-cols-5 gap-1 sm:gap-3 px-4 py-2.5 text-sm ${i % 2 === 0 ? 'bg-slate-50' : 'bg-white'} border-b border-slate-100 last:border-b-0">
+            <div class="sm:col-span-2 font-bold text-navy">${label}</div>
+            <div class="sm:col-span-3 text-slate-700">${val}</div>
+          </div>`
+        )
+        .join('');
+
+      modalSpecsTable.innerHTML = rows;
+      specsModal.classList.remove('hidden');
+      document.body.classList.add('overflow-hidden');
+    }
+
+    function closeSpecsModal() {
+      specsModal.classList.add('hidden');
+      document.body.classList.remove('overflow-hidden');
+    }
+
+    closeModalBtn.addEventListener('click', closeSpecsModal);
+    modalCloseFooter.addEventListener('click', closeSpecsModal);
+    specsModal.addEventListener('click', (e) => {
+      if (e.target === specsModal) closeSpecsModal();
+    });
+    modalInquireBtn.addEventListener('click', () => {
+      if (currentModalProduct) {
+        const name = currentModalProduct.name;
+        closeSpecsModal();
+        inquireProduct(name);
+      }
+    });
+
+    searchInput.addEventListener('input', (e) => {
+      searchQuery = e.target.value;
+      renderProducts();
+    });
+
+    function resetAllFilters() {
+      activeCategory = 'All';
+      searchQuery = '';
+      searchInput.value = '';
+      renderTabs();
+      renderProducts();
+    }
+
+    resetFiltersBtn.addEventListener('click', resetAllFilters);
+    emptyResetBtn.addEventListener('click', resetAllFilters);
+
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuIconOpen = document.getElementById('menu-icon-open');
+    const menuIconClose = document.getElementById('menu-icon-close');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.toggle('hidden');
+      menuIconOpen.classList.toggle('hidden', !isHidden);
+      menuIconClose.classList.toggle('hidden', isHidden);
+    });
+
+    document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        menuIconOpen.classList.remove('hidden');
+        menuIconClose.classList.add('hidden');
+      });
+    });
+
+    const inquiryForm = document.getElementById('inquiry-form');
+    const formSuccess = document.getElementById('form-success');
+    const formSuccessDetails = document.getElementById('form-success-details');
+
+    inquiryForm.addEventListener('submit', (e) => {
+      const actionAttr = inquiryForm.getAttribute('action');
+      if (!actionAttr || actionAttr === '#') {
+        e.preventDefault();
+        const name = document.getElementById('full-name').value.trim();
+        const phone = document.getElementById('phone').value.trim();
+        const city = document.getElementById('city').value.trim();
+        const customerType = document.getElementById('customer-type').value;
+        const product = productInterestInput.value.trim();
+        const message = document.getElementById('message').value.trim();
+
+        const summaryText =
+          `Hello S.G. Equipments, I would like a quote.\n` +
+          `Name: ${name}\nPhone: ${phone}\nCity: ${city}\nType: ${customerType}\n` +
+          `Products: ${product || 'General Catalog'}\nNotes: ${message || '-'}`;
+
+        formSuccessDetails.textContent = product
+          ? `Thank you, ${name}. We noted your interest in "${product}" and opened WhatsApp for +91 98231 33397 (backup: +91 99231 93397).`
+          : `Thank you, ${name}. We opened WhatsApp for +91 98231 33397 (backup: +91 99231 93397).`;
+        formSuccess.classList.remove('hidden');
+
+        window.open(
+          `https://wa.me/${PRIMARY_WHATSAPP}?text=${encodeURIComponent(summaryText)}`,
+          '_blank',
+          'noopener noreferrer'
+        );
+
+        inquiryForm.reset();
+        formSuccess.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      }
+    });
+
+    renderTabs();
+    renderProducts();
+  </script>
+</body>
+</html>
